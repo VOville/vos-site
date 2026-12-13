@@ -7,8 +7,8 @@ Site institucional estático (HTML + CSS, sem build), publicado no GitHub Pages.
 ```
 index.html        página principal (Apresentação, Serviços, Sobre, Contato)
 404.html          página de "não encontrado" (o GitHub Pages usa automaticamente)
-css/style.css     estilos; cores e fontes nas variáveis do topo do arquivo
-assets/           favicon e imagens
+css/style.css     estilos; cores e fontes nas variáveis do topo (mesmos nomes do manual de identidade)
+assets/           favicon; assets/marca/ tem logo, ícones e imagem de compartilhamento
 ```
 
 ## Ver no computador
@@ -23,8 +23,11 @@ Depois abra http://localhost:8090.
 
 - Número do WhatsApp (botão comentado no index.html)
 - CNPJ no rodapé
-- Imagem de compartilhamento (`og:image`)
-- Logo definitivo (hoje é logo em texto + favicon provisório)
+
+## Identidade visual
+
+Manual de identidade visual: https://claude.ai/artifact/FZtta32fCrKXdvfiS5yUHA
+(arquivos originais do logo em `C:\Projetos\vos-identidade`).
 
 ## Publicação
 
