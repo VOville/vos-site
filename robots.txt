@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vosdesenvolvimento.com.br/sitemap.xml

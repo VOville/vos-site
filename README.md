@@ -21,11 +21,11 @@ Depois abra http://localhost:8090.
 
 ## Pendências (marcadas com `TODO` no código)
 
-- Número do WhatsApp e e-mail de contato
+- Número do WhatsApp (botão comentado no index.html)
 - CNPJ no rodapé
-- Domínio: arquivo `CNAME`, `og:url`/`og:image`, `robots.txt` e `sitemap.xml`
+- Imagem de compartilhamento (`og:image`)
 - Logo definitivo (hoje é logo em texto + favicon provisório)
 
 ## Publicação
 
-Cada push na branch `main` do repositório publica o site no GitHub Pages.
+Cada push na branch `main` publica o site no GitHub Pages, em https://vosdesenvolvimento.com.br (DNS na Cloudflare).

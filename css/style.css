@@ -247,6 +247,8 @@ a { color: inherit; }
 .contato__caixa h2 { margin-bottom: .4rem; }
 .contato__caixa p:not(.etiqueta) { color: #b8c4d2; margin: 0; }
 .contato__acoes { display: flex; flex-wrap: wrap; gap: .9rem; }
+.contato__acoes { min-width: 0; }
+.contato__acoes .botao { min-width: 0; max-width: 100%; overflow-wrap: break-word; }
 
 /* ---------- Rodapé ---------- */
 .rodape { padding: 2.5rem 0; border-top: 1px solid var(--borda); }
