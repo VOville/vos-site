@@ -31,4 +31,7 @@ Manual de identidade visual: https://claude.ai/artifact/FZtta32fCrKXdvfiS5yUHA
 
 ## Publicação
 
+Ao mudar o `css/style.css`, aumente o número em `style.css?v=N` no `index.html` e no `404.html`: assim os navegadores de quem já visitou o site baixam o estilo novo em vez de usar o antigo guardado.
+
+
 Cada push na branch `main` publica o site no GitHub Pages, em https://vosdesenvolvimento.com.br (DNS na Cloudflare).

@@ -184,6 +184,7 @@ a { color: inherit; }
   right: max(1.25rem, calc((100% - var(--largura)) / 2));
   top: 50%;
   width: clamp(160px, 24vw, 300px);
+  height: auto;
   transform: translateY(-50%);
   opacity: .9;
   pointer-events: none;
