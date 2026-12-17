@@ -21,7 +21,6 @@ Depois abra http://localhost:8090.
 
 ## Pendências (marcadas com `TODO` no código)
 
-- Número do WhatsApp (botão comentado no index.html)
 - CNPJ no rodapé
 
 ## Identidade visual
